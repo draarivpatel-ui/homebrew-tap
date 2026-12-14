@@ -2,34 +2,34 @@
 class Flisk < Formula
   desc "Run your whole app locally with one command"
   homepage "https://flisk.sh"
-  version "1.4.85"
+  version "1.4.86"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.85/flisk-darwin-arm64"
-      sha256 "a7f40def911d245d9defcb631a4492a56afc11f8b1a504d6e4fc8e7d9dda7d48"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.86/flisk-darwin-arm64"
+      sha256 "766e9062b0da67dc22fa0b1e2770261377fbd1c8d2e9b46acdad3e0703cf5f28"
     end
     on_intel do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.85/flisk-darwin-amd64"
-      sha256 "f1e6d5bd34d816003c10b35f6daabc6eeac3907754c7229259e151eed9fea2d2"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.86/flisk-darwin-amd64"
+      sha256 "12ced51064e965ccb98de4e5c88dcfb8738b803189e758b21b81de0b2f94fce1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.85/flisk-linux-arm64"
-      sha256 "92afc9078758f5b0e7dda4e823d948d496d2813ceb08dbe6dea6ba4bd31dca25"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.86/flisk-linux-arm64"
+      sha256 "3bdcac056cc93ff8206ae8e4e857baa9e4d0da0577d257ccdcff0a31e380a1ab"
     end
     on_intel do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.85/flisk-linux-amd64"
-      sha256 "3ee25bec0374abc20f750566403355685e91ee82cb4aa9adaae31c5aafb35d40"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.86/flisk-linux-amd64"
+      sha256 "430887d0dfb58e2eeed4bfb4341c3c708cea4f69eee89dba986cd5d4e14090e8"
     end
   end
 
   resource "engine" do
-    url "https://github.com/flisk-sh/releases/releases/download/v1.4.85/flisk-cli-engine.tar.gz"
-    sha256 "3b6699ed90686e423eef719946dd4df631cadd65b4fe91d952a4f196e6293e0a"
+    url "https://github.com/flisk-sh/releases/releases/download/v1.4.86/flisk-cli-engine.tar.gz"
+    sha256 "6bff9b09fd02f5c60ebcb60bfc175f0caee4e7eae852615db6bacba26dda6ae2"
   end
 
   # The binary carries its program after the executable, so it must not be stripped.
