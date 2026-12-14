@@ -14,4 +14,4 @@ Each hour, [a workflow](.github/workflows/update.yml) looks for a new release. I
 
 `Formula/flisk.rb` is written by `scripts/update-formula.sh`. To change it, change the script.
 
-Bugs in Flisk itself go to [flisk-sh/flisk](https://github.com/flisk-sh/flisk/issues).
+Bugs in Flisk itself go to [flisk-sh/flisk](https://github.com/flisk-sh/flisk-cli/issues).
